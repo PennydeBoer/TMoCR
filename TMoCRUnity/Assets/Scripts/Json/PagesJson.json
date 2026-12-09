@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "pageNumber": "0",
+      "dialogue": [ "The Mystery of Chimney Rock" ],
+      "personSpeaking": [ "None" ]
+    },
+    {
+      "pageNumber": "1",
+      "dialogue": [ "Warning" ],
+      "personSpeaking": [ "None" ]
+    },
+    {
+      "pageNumber": "2",
+      "dialogue": [
+        "Does anyone live in the main house",
+        "Chimney Rock? \nMost people around here wouldn't live there for a million dollars.",
+        "It's supposed to be cursed",
+        "They say that some people who have gone inside have never been seen again. \nWhat happened to them is still a mystery"
+      ],
+      "personSpeaking": [ "Player", "Michael", "Jane", "Jane" ]
+    },
+    {
+      "pageNumber": "3",
+      "dialogue": [
+        "You see, \nMrs. Bigley lived in Chimney Rock alone with her cat, Melissa, for many years. \nJust before she died, she put in her will that the cat could live there for the rest of its life. \nSince then, there's just been the cat in that big house.",
+        "That's weird",
+        "It's more than weird, \nPeople have disappeared!",
+        "The police never found anyone--only the cat,\n but some people say Mrs. Bigley never died at all, \nand that she's still living there herself!",
+        "What does the caretaker say?",
+        "He doesn't say anything,\n some say he's crazy, and some say he's mean.\n But I guess he's afraid of the curse too.\n I've heard he won't set foot inside Chimney Rock.",
+        "You're kidding,",
+        "If you think we're kidding,\n why don't you go inside and look for yourself."
+      ],
+      "personSpeaking": [ "Michael", "Player", "Jane", "Michael", "Player", "Michael", "Player", "Micheal" ]
+    },
+    {
+      "pageNumber": "4",
+      "dialogue": [ "Warning4" ],
+      "personSpeaking": [ "None" ]
+    },
+    {
+      "pageNumber": "5",
+      "dialogue": [ "Warning5" ],
+      "personSpeaking": [ "None" ]
+    },
+    {
+      "pageNumber": "6",
+      "dialogue": [ "Warning6" ],
+      "personSpeaking": [ "None" ]
+    }
+  ]
+}

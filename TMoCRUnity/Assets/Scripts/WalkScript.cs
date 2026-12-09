@@ -3,6 +3,7 @@ using UnityEngine;
 public class WalkScript : MonoBehaviour
 {
     private Animator animator;
+    private bool grounded = true;
     private void Start()
     {
         animator = GetComponent<Animator>();
@@ -23,10 +24,23 @@ public class WalkScript : MonoBehaviour
             transform.Translate(Vector3.left * Time.deltaTime * .5f);
             animator.SetBool("Walking", true);
         }
+        else if (Input.GetKeyDown(KeyCode.Space) &&  grounded)
+        {
+            transform.Translate(Vector3.up * Time.deltaTime * 10f);
+            grounded = false;
+        }
         else
         {
             animator.SetBool("Walking", false);
             gameObject.GetComponent<SpriteRenderer>().flipX = false;
+            if (!grounded)
+            {
+                transform.Translate(Vector3.down * Time.deltaTime * .5f);
+            }
+        }
+        if (transform.position.y <= -0.125f)
+        {
+            grounded = true;
         }
     }
 }
